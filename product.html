@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AROMATICA | 티트리 퓨리파잉 샴푸</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+
+    <!-- Site Header (Same as index.html) -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-left">
+            <button class="hamburger-btn" aria-label="메뉴 열기" id="menuToggleBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <a href="index.html" class="header-logo" id="homeLogoLink">
+            <img src="aromatica.logo.png" alt="AROMATICA 로고">
+        </a>
+
+        <div class="header-right">
+            <button class="icon-btn icon-search" aria-label="검색" id="searchBtn"></button>
+            <button class="icon-btn icon-user" aria-label="마이페이지" id="userBtn"></button>
+            <button class="icon-btn icon-bag" aria-label="장바구니" id="cartBtn"></button>
+        </div>
+    </header>
+
+    <!-- Side Menu Drawer (Same as index.html) -->
+    <nav class="side-drawer" id="sideDrawer" aria-label="사이드 메뉴">
+        <div class="drawer-nav">
+            <ul>
+                <li><a href="#">BRAND STORY</a></li>
+                <li><a href="bestsellers.html">BESTSELLERS</a></li>
+                <li><a href="hair-scalp.html">HAIR & SCALP</a></li>
+                <li><a href="skincare.html">SKINCARE</a></li>
+                <li><a href="#">REFILL STATION</a></li>
+                <li><a href="#">COMMUNITY</a></li>
+            </ul>
+        </div>
+        <div class="drawer-footer">
+            <div class="drawer-footer-links">
+                <a href="#">로그인</a>
+                <a href="#">회원가입</a>
+                <a href="#">고객센터</a>
+            </div>
+            <p>© AROMATICA. All rights reserved.</p>
+        </div>
+    </nav>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <main class="site-main product-page">
+        <!-- 1. 제품 정보 영역 -->
+        <section class="product-overview container">
+            <div class="overview-grid">
+                <!-- Left: Product Description -->
+                <div class="overview-left">
+                    <div class="breadcrumb">헤어 > 두피 > 샴푸</div>
+                    <div class="eng-title">Tea Tree Purifying Shampoo</div>
+                    <h1 class="kr-title">[탈모케어] 티트리 퓨리파잉 샴푸 750ML</h1>
+                    
+                    <div class="rating">
+                        <span class="star">★ 5.0</span>
+                        <span class="review-count">204 리뷰보기</span>
+                    </div>
+
+                    <div class="tabs">
+                        <span class="tab active">제품 설명</span>
+                        <span class="tab">주요성분</span>
+                        <span class="tab">사용법</span>
+                    </div>
+
+                    <div class="desc-tags">유분 케어 · 산뜻한 정수리 · 모공 청정 · 쿨링감 & 진정 · 탈모기능성</div>
+                    
+                    <p class="desc-text">
+                        두피의 과도한 유분을 시원하게 씻어내 청결한 두피와 모발 유지에 도움을 주는 두피 샴푸. 티트리가 과잉 피지를 케어하여 하루 종일 떡지지 않고 산뜻한 두피 환경을 만들어줍니다. 페퍼민트와 박하가 열 오른 두피를 빠르게 쿨링하여 두피 열감증을 해소합니다.
+                    </p>
+
+                    <div class="vegan-logo">
+                        <img src="aromatica.logo.png" alt="Vegan Logo" style="width: 50px; opacity: 0.5;">
+                        <span style="font-weight: 700; font-size: 16px;">Vegan</span>
+                    </div>
+                </div>
+
+                <!-- Center: Main Image -->
+                <div class="overview-center">
+                    <div class="main-image-wrapper">
+                        <img src="Container5.png" alt="티트리 퓨리파잉 샴푸">
+                    </div>
+                </div>
+
+                <!-- Right: Purchase Area -->
+                <div class="overview-right">
+                    <div class="price-area">
+                        <div class="original-price">42,000원</div>
+                        <div class="discount-row">
+                            <span class="discount-rate">30%</span>
+                            <span class="current-price">29,400원</span>
+                        </div>
+                    </div>
+
+                    <div class="benefit-box">
+                        <div class="benefit-title">최대 혜택가 <span>30% 29,400원 ^</span></div>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-num">1</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+
+                    <div class="total-price">
+                        총 상품금액 <span>29,400원</span>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="btn-cart">장바구니</button>
+                        <button class="btn-buy">구매하기</button>
+                    </div>
+                    <div class="bonus-point">*지금 신규가입시 10% 추가 할인쿠폰 지급</div>
+
+                    <div class="gift-box">
+                        <div class="gift-title">사은품</div>
+                        <div class="gift-item">
+                            <img src="Container6.png" alt="스크럽 샴푸">
+                            <div>
+                                <div class="gift-name">로즈마리 솔트 스크럽 샴푸 120g</div>
+                                <div class="gift-cond">3만원 이상 첫 구매시</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 핵심 특징 섹션 -->
+        <section class="core-features container">
+            <h2 class="section-heading">Point</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>핵심 효능</h3>
+                    <p>과도한 피지와 유분을 조절하여 산뜻하고 깨끗한 두피 환경을 완성합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>저자극 케어</h3>
+                    <p>민감한 두피도 안심하고 사용할 수 있는 마일드 포뮬러를 적용했습니다.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>자연 유래 성분</h3>
+                    <p>티트리와 페퍼민트 추출물이 상쾌한 쿨링감과 깊은 영양을 전달합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>일상 속 케어</h3>
+                    <p>매일의 샴푸 루틴만으로도 전문가에게 관리받은 듯한 프레시함을 느낄 수 있습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 비건 & 친환경 가치 섹션 -->
+        <section class="eco-values container">
+            <h2 class="section-heading">AROMATICA VALUES</h2>
+            <div class="value-grid">
+                <div class="value-item">
+                    <div class="value-icon">🌿</div>
+                    <h4>100% VEGAN</h4>
+                    <p>동물성 원료 배제</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🐰</div>
+                    <h4>Cruelty Free</h4>
+                    <p>동물실험 반대</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">♻️</div>
+                    <h4>Sustainable Packaging</h4>
+                    <p>지속가능한 패키지</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">✨</div>
+                    <h4>Clean Formula</h4>
+                    <p>불필요한 성분 최소화</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 주요 성분 섹션 -->
+        <section class="key-ingredients container">
+            <div class="ingredients-header">
+                <h2 class="section-heading">Key Ingredients</h2>
+                <p>자연 유래 성분을 바탕으로<br>건강한 케어를 제공합니다.</p>
+            </div>
+            <div class="ingredient-cards">
+                <div class="ing-card">
+                    <div class="ing-img placeholder-img"></div>
+                    <h4>티트리 추출물</h4>
+                    <p>과잉 피지 조절 및 두피 진정</p>
+                </div>
+                <div class="ing-card">
+                    <div class="ing-img placeholder-img"></div>
+                    <h4>페퍼민트 오일</h4>
+                    <p>빠른 쿨링감 부여 및 열감 해소</p>
+                </div>
+                <div class="ing-card">
+                    <div class="ing-img placeholder-img"></div>
+                    <h4>BHA (살리실산)</h4>
+                    <p>모공 속 묵은 각질 딥 클렌징</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 사용 방법 섹션 -->
+        <section class="how-to-use container">
+            <h2 class="section-heading">How to Use</h2>
+            <div class="step-grid">
+                <div class="step-item">
+                    <div class="step-num">STEP 01</div>
+                    <h4 class="step-title">적당량 사용</h4>
+                    <p>미온수로 모발과 두피를 충분히 적신 후, 적당량을 덜어냅니다.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">STEP 02</div>
+                    <h4 class="step-title">부드럽게 케어</h4>
+                    <p>두피를 중심으로 거품을 내어 손가락 끝으로 부드럽게 마사지합니다.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">STEP 03</div>
+                    <h4 class="step-title">깨끗하게 마무리</h4>
+                    <p>잔여물이 남지 않도록 미온수로 깨끗하게 헹구어 냅니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 브랜드 철학 섹션 -->
+        <section class="brand-philosophy-sub container">
+            <div class="philosophy-content">
+                <h2 class="section-heading">Sustainable Beauty</h2>
+                <p class="philosophy-text">자연과 사람의 균형을 생각하는<br>지속가능한 뷰티 라이프를 제안합니다.</p>
+                <ul class="philosophy-list">
+                    <li>자연 유래 원료</li>
+                    <li>비건 포뮬러</li>
+                    <li>친환경 패키지</li>
+                    <li>책임 있는 생산</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Site Footer (Same as index.html) -->
+    <footer class="site-footer" id="siteFooter">
+        <div class="footer-nav">
+            <div class="footer-col-info">
+                <h4>고객만족센터</h4>
+                <p style="font-size: 20px; font-weight: 700; color: var(--color-primary); margin-bottom: 10px;">1600-3689</p>
+                <p>평일 09:00 - 18:00 (점심시간 12:00 - 13:00)<br>토, 일, 공휴일 휴무<br>이메일: cs@aromatica.co.kr</p>
+            </div>
+            <div class="footer-col">
+                <h4>주문 및 문의</h4>
+                <ul>
+                    <li><a href="#">주문조회</a></li>
+                    <li><a href="#">반품안내</a></li>
+                    <li><a href="#">자주하는질문</a></li>
+                    <li><a href="#">제품리뷰</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>소셜미디어</h4>
+                <ul>
+                    <li><a href="#">인스타그램</a></li>
+                    <li><a href="#">유튜브</a></li>
+                    <li><a href="#">틱톡</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>B2B</h4>
+                <ul>
+                    <li><a href="#">대량구매</a></li>
+                    <li><a href="#">제휴문의</a></li>
+                    <li><a href="#">주요 연락처</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>관련 사이트</h4>
+                <ul>
+                    <li><a href="#">회사소개 및 투자정보</a></li>
+                    <li><a href="#">아로마테라피 평가실</a></li>
+                    <li><a href="#">글로벌 공식몰</a></li>
+                    <li><a href="#">인재채용</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-top" style="margin-top: 60px;">
+            <div style="font-family: 'Outfit', sans-serif; font-size: calc(15vw); font-weight: 700; color: var(--color-primary); letter-spacing: -2px; line-height: 1; text-align: center; text-transform: uppercase;">
+                AROMATICA
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 주식회사 아로마티카. All rights reserved. Renewal Portfolio by Lee Yoon-jin.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Execution -->
+    <script src="script.js"></script>
+</body>
+
+</html>

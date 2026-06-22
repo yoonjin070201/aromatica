@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AROMATICA | 아로마티카 공식몰 리뉴얼</title>
+    <meta name="description" content="더 나은 피부를 위한 선택, 더 나은 환경을 만듭니다. 아로마티카 공식몰 리뉴얼 포트폴리오.">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=27">
+</head>
+
+<body>
+
+    <!-- Site Header -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-left">
+            <button class="hamburger-btn" aria-label="메뉴 열기" id="menuToggleBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <a href="#" class="header-logo" id="homeLogoLink">
+            <img src="aromatica.logo.png" alt="AROMATICA 로고">
+        </a>
+
+        <div class="header-right">
+            <button class="icon-btn icon-search" aria-label="검색" id="searchBtn"></button>
+            <button class="icon-btn icon-user" aria-label="마이페이지" id="userBtn"></button>
+            <button class="icon-btn icon-bag" aria-label="장바구니" id="cartBtn"></button>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <button class="search-close-btn" id="searchCloseBtn" aria-label="검색창 닫기">
+            <span></span>
+            <span></span>
+        </button>
+        <div class="search-container">
+            <h2 class="search-title">무엇을 찾으시나요?</h2>
+            <form class="search-form" action="#" method="get" onsubmit="event.preventDefault(); alert('검색 기능은 준비 중입니다.');">
+                <input type="text" class="search-input" placeholder="검색어를 입력해주세요.">
+                <button type="submit" class="search-submit-btn" aria-label="검색">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+            <div class="search-suggestions">
+                <p>추천 검색어</p>
+                <div class="suggestion-tags">
+                    <a href="#">#로즈마리</a>
+                    <a href="#">#알로에베라</a>
+                    <a href="#">#티트리</a>
+                    <a href="#">#샴푸</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="login-modal-overlay" id="loginModalOverlay">
+        <div class="login-modal">
+            <button class="login-close-btn" id="loginCloseBtn" aria-label="닫기">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="login-content">
+                <h2 class="login-title">Log in</h2>
+                
+                <form class="login-form" action="#" method="post">
+                    <div class="input-group">
+                        <input type="text" id="loginId" placeholder="아이디*" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="loginPw" placeholder="패스워드*" required>
+                    </div>
+                    
+                    <div class="login-options">
+                        <label class="save-id">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            아이디 저장
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn-login-main">로그인</button>
+                </form>
+                
+                <div class="login-links">
+                    <a href="#">아이디찾기</a> <span class="divider">|</span> <a href="#">비밀번호찾기</a>
+                </div>
+                
+                <div class="social-login">
+                    <button class="btn-social btn-kakao">
+                        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="#391B1B" d="M12 4C7.58172 4 4 7.02944 4 10.7667C4 13.1537 5.48512 15.2536 7.74786 16.4251L7.00938 19.1678C6.91523 19.5167 7.29177 19.7896 7.58784 19.589L10.9163 17.3341C11.2678 17.3888 11.6293 17.4167 12 17.4167C16.4183 17.4167 20 14.3872 20 10.65C20 6.91277 16.4183 4 12 4Z"/></svg>
+                        카카오로 시작하기
+                    </button>
+                    <button class="btn-social btn-naver">
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="#03C75A" d="M16.273 12.845 7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727v12.845z"/></svg>
+                        네이버로 시작하기
+                    </button>
+                    <button class="btn-social btn-apple">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="16" height="16"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                        APPLE로 로그인
+                    </button>
+                </div>
+                
+                <div class="login-footer">
+                    <div class="login-footer-text">
+                        <span>아직 회원이 아니신가요?</span>
+                        <a href="#">비회원 주문조회</a>
+                    </div>
+                    <button class="btn-register">회원가입 후 혜택받기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Side Menu Drawer -->
+    <nav class="side-drawer" id="sideDrawer" aria-label="사이드 메뉴">
+        <div class="drawer-nav">
+            <ul>
+                <li><a href="#" id="menuLink1">BRAND STORY</a></li>
+                <li><a href="bestsellers.html" id="menuLink2">BESTSELLERS</a></li>
+                <li><a href="hair-scalp.html" id="menuLink3">HAIR & SCALP</a></li>
+                <li><a href="skincare.html" id="menuLink4">SKINCARE</a></li>
+                <li><a href="#" id="menuLink5">REFILL STATION</a></li>
+                <li><a href="#" id="menuLink6">COMMUNITY</a></li>
+            </ul>
+        </div>
+        <div class="drawer-footer">
+            <div class="drawer-footer-links">
+                <a href="#" id="drawerLogin">로그인</a>
+                <a href="#" id="drawerJoin">회원가입</a>
+                <a href="#" id="drawerCs">고객센터</a>
+            </div>
+            <p>© AROMATICA. All rights reserved.</p>
+        </div>
+    </nav>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- Main Content -->
+    <main class="site-main">
+
+        <!-- Hero Slider Section -->
+        <section class="hero-slider-section" aria-label="메인 프로모션 슬라이더">
+            <div class="slider-container" id="heroSlider">
+                <!-- Slide 1 -->
+                <div class="slide active" id="slide0">
+                    <img src="aromatica1.png?v=7" alt="공식몰 한정 멤버십 혜택 쿠폰 & 사은품 증정">
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide" id="slide1">
+                    <img src="aromatica2.png?v=7" alt="수딩 알로에 베라 젤 쿨링 진정 케어">
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide" id="slide2">
+                    <img src="aromatica3.png?v=7" alt="리필 세트 15% 할인 일회용품 줄이기">
+                </div>
+            </div>
+
+            <!-- Navigation Dots -->
+            <div class="slider-dots" id="sliderDots"></div>
+        </section>
+
+        <!-- Brand Philosophy Banner -->
+        <section class="brand-philosophy-section" aria-label="브랜드 철학">
+            <div class="philosophy-banner">
+                <img src="aromatica.hero.png" alt="아로마티카 에센셜 글라스 보틀">
+                <div class="philosophy-overlay">
+                    <h2 class="philosophy-title" id="philoTitle">더 나은 피부를 위한 선택,<br>더 나은 환경을 만듭니다.</h2>
+                    <p class="philosophy-desc" id="philoDesc">아로마티카는 제품의 효능을 넘어 지속가능한 뷰티를 실천합니다.</p>
+                    <div class="philosophy-logo" id="philoLogo">AROMATICA</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Split Banners -->
+        <section class="promo-banners-section" aria-label="베스트 및 이벤트 안내">
+            <!-- Left Banner: Best Products -->
+            <article class="promo-card" id="promoBest">
+                <div class="promo-img-wrapper">
+                    <img src="hero.hair.png" alt="머리를 마사지 빗으로 감겨주는 모습">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-tag">COLLECTION</span>
+                    <h3 class="promo-title">베스트 제품</h3>
+                    <p class="promo-desc">스킨케어부터 헤어케어까지 베스트셀러를 만나보세요.</p>
+                    <a href="#" class="promo-btn" id="linkPromoBest">바로가기</a>
+                </div>
+            </article>
+
+            <!-- Right Banner: Aromatian recruitment -->
+            <article class="promo-card" id="promoRecruit">
+                <div class="promo-img-wrapper">
+                    <img src="aromatica.people.png" alt="아로마티카 서포터즈 웃고 있는 여성들">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-tag">MEMBERSHIP</span>
+                    <h3 class="promo-title">아로마티칸 모집</h3>
+                    <p class="promo-desc">브랜드 서포터즈 아로마티칸에 지원하고 지속가능한 뷰티를 경험하세요.</p>
+                    <a href="#" class="promo-btn" id="linkPromoRecruit">지원하기</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- Best Seller Section -->
+        <section class="section-padding" aria-labelledby="bestSellerTitle" id="bestsellers">
+            <div class="section-header">
+                <h2 class="section-title" id="bestSellerTitle">베스트셀러</h2>
+                <a href="#" class="section-more-link" id="bestSellerMore">view all</a>
+            </div>
+
+            <div class="product-grid" id="bestSellerGrid">
+                <!-- Product 1 -->
+                <article class="product-card" id="bestProd1">
+                    <div class="product-img-holder">
+                        <img src="Container1.png" alt="수딩 알로에 베라 젤" loading="lazy">
+                        <span class="product-badge">BEST</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnB1"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnB1"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">수딩 알로에 베라 젤 300ml</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">11,000원</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" id="bestProd2">
+                    <div class="product-img-holder">
+                        <img src="Container2.png" alt="버가못 & 패출리 멀티밤" loading="lazy">
+                        <span class="product-badge">NEW</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnB2"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnB2"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">버가못 & 패출리 멀티밤 25g</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">23,000원</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" id="bestProd3">
+                    <div class="product-img-holder">
+                        <img src="Container3.png" alt="미니 트래블 스킨케어 세트" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnB3"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnB3"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">미니 트래블 스킨케어 세트 (7종)</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">18,000원</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card" id="bestProd4">
+                    <div class="product-img-holder">
+                        <img src="Container4.png" alt="티트리 밸런싱 토너" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnB4"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnB4"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">티트리 밸런싱 토너 200ml</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">19,000원</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Scalp & Hair Care Section -->
+        <section class="section-padding" aria-labelledby="hairCareTitle" id="hair-scalp"
+            style="border-top: 1px solid var(--color-border);">
+            <div class="section-header">
+                <h2 class="section-title" id="hairCareTitle">산뜻한 스칼프 & 헤어 케어</h2>
+                <a href="#" class="section-more-link" id="hairCareMore">view all</a>
+            </div>
+
+            <div class="product-grid" id="hairCareGrid">
+                <!-- Product 5 -->
+                <article class="product-card" id="hairProd1">
+                    <div class="product-img-holder">
+                        <img src="Container5.png" alt="로즈마리 스칼프 스케일링 샴푸" loading="lazy">
+                        <span class="product-badge">BEST</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnH1"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnH1"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">로즈마리 스칼프 스케일링 샴푸 400ml</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">20,000원</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card" id="hairProd2">
+                    <div class="product-img-holder">
+                        <img src="Container6.png" alt="로즈마리 솔트 스크럽 샴푸" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnH2"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnH2"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">로즈마리 솔트 스크럽 샴푸 165g</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">26,000원</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 7 -->
+                <article class="product-card" id="hairProd3">
+                    <div class="product-img-holder">
+                        <img src="Container7.png" alt="로즈마리 루트 인핸서" loading="lazy">
+                        <span class="product-badge">BEST</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnH3"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnH3"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">로즈마리 루트 인핸서 100ml</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">16,000원</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 8 -->
+                <article class="product-card" id="hairProd4">
+                    <div class="product-img-holder">
+                        <img src="Container8.png" alt="로즈마리 스칼프 액티브 앰플" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" aria-label="위시리스트에 담기" id="wishBtnH4"><span
+                                    class="icon-heart"></span></button>
+                            <button class="action-btn cart-btn" aria-label="장바구니에 담기" id="cartBtnH4"><span
+                                    class="icon-cart"></span></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">AROMATICA</div>
+                        <h3 class="product-name">로즈마리 스칼프 액티브 앰플 15ml</h3>
+                        <div class="product-price-wrapper">
+                            <span class="product-price">22,000원</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Magazine Section -->
+        <section class="section-padding" aria-labelledby="magazineTitle"
+            style="border-top: 1px solid var(--color-border); background-color: var(--color-bg-card);">
+            <div class="section-header">
+                <h2 class="section-title" id="magazineTitle">매거진</h2>
+                <a href="#" class="section-more-link" id="magazineMore">view all</a>
+            </div>
+
+            <div class="magazine-grid" id="magazineGrid">
+                <!-- Card 1 -->
+                <article class="magazine-card" id="magCard1">
+                    <div class="magazine-img-holder">
+                        <img src="Container9.png" alt="Project Soil">
+                    </div>
+                    <div class="magazine-info">
+                        <h3 class="magazine-title">Project Soil,<br>식물의 힘이 시작되는 곳을 바라봅니다</h3>
+                        <p class="magazine-desc">아로마티카가 빌려 쓰는 자연,<br>그 시작점</p>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="magazine-card" id="magCard2">
+                    <div class="magazine-img-holder">
+                        <img src="Container10.png" alt="로즈마리 PDRN 스칼프 세럼">
+                    </div>
+                    <div class="magazine-info">
+                        <h3 class="magazine-title">로즈마리 연구만 23년!<br>아로마티카의 로즈마리 PDRN 스칼프 세럼</h3>
+                        <p class="magazine-desc">탈모케어부터 두피 보습까지<br>새로운 두피 세럼을 경험해 보세요</p>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="magazine-card" id="magCard3">
+                    <div class="magazine-img-holder">
+                        <img src="Container11.png" alt="기부 박스">
+                    </div>
+                    <div class="magazine-info">
+                        <h3 class="magazine-title">토닥토닥, 회복이 필요한<br>아이들에게 전하는 작은 위로</h3>
+                        <p class="magazine-desc">선물 상자에 담아 전한<br>안전하다는 감각</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="siteFooter">
+
+
+        <div class="footer-nav">
+            <div class="footer-col-info" id="footerColInfo">
+                <h4>고객만족센터</h4>
+                <p style="font-size: 20px; font-weight: 700; color: var(--color-primary); margin-bottom: 10px;">
+                    1600-3689</p>
+                <p>평일 09:00 - 18:00 (점심시간 12:00 - 13:00)<br>토, 일, 공휴일 휴무<br>이메일: cs@aromatica.co.kr</p>
+            </div>
+            <div class="footer-col" id="footerCol1">
+                <h4>주문 및 문의</h4>
+                <ul>
+                    <li><a href="#" id="fLink1_1">주문조회</a></li>
+                    <li><a href="#" id="fLink1_2">반품안내</a></li>
+                    <li><a href="#" id="fLink1_3">자주하는질문</a></li>
+                    <li><a href="#" id="fLink1_4">제품리뷰</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="footerCol2">
+                <h4>소셜미디어</h4>
+                <ul>
+                    <li><a href="#" id="fLink2_1">인스타그램</a></li>
+                    <li><a href="#" id="fLink2_2">유튜브</a></li>
+                    <li><a href="#" id="fLink2_3">틱톡</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="footerCol3">
+                <h4>B2B</h4>
+                <ul>
+                    <li><a href="#" id="fLink3_1">대량구매</a></li>
+                    <li><a href="#" id="fLink3_2">제휴문의</a></li>
+                    <li><a href="#" id="fLink3_3">주요 연락처</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="footerCol4">
+                <h4>관련 사이트</h4>
+                <ul>
+                    <li><a href="#" id="fLink4_1">회사소개 및 투자정보</a></li>
+                    <li><a href="#" id="fLink4_2">아로마테라피 평가실</a></li>
+                    <li><a href="#" id="fLink4_3">글로벌 공식몰</a></li>
+                    <li><a href="#" id="fLink4_4">인재채용</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-top">
+            <div style="font-family: 'Outfit', sans-serif; font-size: calc(15vw); font-weight: 700; color: var(--color-primary); letter-spacing: -2px; line-height: 1; text-align: left; text-transform: uppercase;"
+                id="footerBrandWordmark">
+                AROMATICA
+            </div>
+        </div>
+
+        <div class="footer-bottom" id="footerBottom">
+            <p>© 2026 주식회사 아로마티카. All rights reserved. Renewal Portfolio by Lee Yoon-jin.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Execution -->
+    <script src="script.js?v=12"></script>
+</body>
+
+</html>
